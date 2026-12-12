@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-11T11:15:51.532692+00:00",
-  "total_deals": 4275,
+  "timestamp": "2026-12-12T04:41:04.091338+00:00",
+  "total_deals": 3737,
   "banks": {
     "HBL": {
       "ok": 20,
@@ -20,12 +20,12 @@
     "Alfalah": {
       "ok": 20,
       "fail": 0,
-      "deals": 578
+      "deals": 0
     },
     "MCB": {
       "ok": 20,
       "fail": 0,
-      "deals": 599
+      "deals": 639
     },
     "Askari": {
       "ok": 20,
