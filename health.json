@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-18T07:28:29.042399+00:00",
-  "total_deals": 3784,
+  "timestamp": "2026-12-18T14:31:22.339561+00:00",
+  "total_deals": 3768,
   "banks": {
     "HBL": {
       "ok": 20,
       "fail": 0,
-      "deals": 742
+      "deals": 723
     },
     "UBL": {
       "ok": 20,
@@ -30,7 +30,7 @@
     "Askari": {
       "ok": 20,
       "fail": 0,
-      "deals": 754
+      "deals": 757
     },
     "Allied": {
       "ok": 20,
