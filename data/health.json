@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-19T20:48:24.605519+00:00",
-  "total_deals": 3772,
+  "timestamp": "2026-12-20T00:15:30.766260+00:00",
+  "total_deals": 3709,
   "banks": {
     "HBL": {
       "ok": 20,
       "fail": 0,
-      "deals": 727
+      "deals": 673
     },
     "UBL": {
       "ok": 20,
@@ -15,7 +15,7 @@
     "Meezan": {
       "ok": 20,
       "fail": 0,
-      "deals": 457
+      "deals": 453
     },
     "Alfalah": {
       "ok": 20,
@@ -35,7 +35,7 @@
     "Allied": {
       "ok": 20,
       "fail": 0,
-      "deals": 732
+      "deals": 727
     }
   },
   "overall": "OK"
