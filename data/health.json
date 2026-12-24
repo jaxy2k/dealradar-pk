@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-24T02:02:55.011345+00:00",
-  "total_deals": 3749,
+  "timestamp": "2026-12-24T08:25:44.407879+00:00",
+  "total_deals": 3747,
   "banks": {
     "HBL": {
       "ok": 20,
@@ -25,7 +25,7 @@
     "MCB": {
       "ok": 20,
       "fail": 0,
-      "deals": 602
+      "deals": 605
     },
     "Askari": {
       "ok": 20,
@@ -35,7 +35,7 @@
     "Allied": {
       "ok": 20,
       "fail": 0,
-      "deals": 741
+      "deals": 736
     }
   },
   "overall": "OK"
