@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-30T11:26:11.187347+00:00",
-  "total_deals": 3173,
+  "timestamp": "2026-12-30T22:00:42.222721+00:00",
+  "total_deals": 3837,
   "banks": {
     "HBL": {
       "ok": 20,
       "fail": 0,
-      "deals": 598
+      "deals": 657
     },
     "UBL": {
       "ok": 20,
       "fail": 0,
-      "deals": 389
+      "deals": 455
     },
     "Meezan": {
       "ok": 20,
       "fail": 0,
-      "deals": 434
+      "deals": 445
     },
     "Alfalah": {
       "ok": 20,
@@ -25,17 +25,17 @@
     "MCB": {
       "ok": 20,
       "fail": 0,
-      "deals": 476
+      "deals": 658
     },
     "Askari": {
       "ok": 20,
       "fail": 0,
-      "deals": 694
+      "deals": 887
     },
     "Allied": {
       "ok": 20,
       "fail": 0,
-      "deals": 582
+      "deals": 735
     }
   },
   "overall": "OK"
